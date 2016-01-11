@@ -1,0 +1,1 @@
+A simple example of an OSX client that demonstrates how to use the Bluetooth LE Peripheral framework to implement a long running iOS background task.  Must be paired with LongRunningBluetoothPeripheraliOSExample located [here](https://github.com/drbobdugan/LongRunningBluetoothPeripheraliOSExample.git)
